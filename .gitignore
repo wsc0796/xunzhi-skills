@@ -1,0 +1,13 @@
+# Obsidian personal workspace
+.obsidian/
+
+# Claudian session data
+.claudian/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
